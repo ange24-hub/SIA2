@@ -4,7 +4,11 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
+<<<<<<< HEAD
     "content-hash": "bdc6d92507d397adf1c269ed49ec424d",
+=======
+    "content-hash": "c514d8f7b9fc5970bdd94287905ef584",
+>>>>>>> f42dd7813cec1f027599f7df1a64340a774ccc85
     "packages": [
         {
             "name": "brick/math",
@@ -6192,6 +6196,7 @@
             "time": "2025-04-30T06:54:44+00:00"
         },
         {
+<<<<<<< HEAD
             "name": "laravel/breeze",
             "version": "v2.3.8",
             "source": {
@@ -6253,6 +6258,8 @@
             "time": "2025-07-18T18:49:59+00:00"
         },
         {
+=======
+>>>>>>> f42dd7813cec1f027599f7df1a64340a774ccc85
             "name": "laravel/pail",
             "version": "v1.2.5",
             "source": {
@@ -8446,12 +8453,21 @@
     ],
     "aliases": [],
     "minimum-stability": "stable",
+<<<<<<< HEAD
     "stability-flags": [],
+=======
+    "stability-flags": {},
+>>>>>>> f42dd7813cec1f027599f7df1a64340a774ccc85
     "prefer-stable": true,
     "prefer-lowest": false,
     "platform": {
         "php": "^8.2"
     },
+<<<<<<< HEAD
     "platform-dev": [],
     "plugin-api-version": "2.3.0"
+=======
+    "platform-dev": {},
+    "plugin-api-version": "2.9.0"
+>>>>>>> f42dd7813cec1f027599f7df1a64340a774ccc85
 }
